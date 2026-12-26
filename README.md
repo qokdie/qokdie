@@ -34,18 +34,6 @@ const gokdeniz = {
 - **Node.js** — Previous project development
 - **System Administration** — Windows & Linux environments
 
-## 📊 GitHub Stats / İstatistikler
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=qokdie&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=qokdie&layout=compact&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=qokdie&theme=tokyonight&hide_border=true)
-
-</div>
-
 ## 🎯 Goals / Hedefler
 
 - [ ] Master Local LLM Infrastructure & Deployment
@@ -60,7 +48,7 @@ const gokdeniz = {
 
 ### 💡 *"Creating is the best way to learn."*
 
-*"Yaratmak, öğrenmenin en iyi yoludur."*
+*"Fake it till' you make it!"*
 
 **⭐ From [qokdie](https://github.com/qokdie)**
 
